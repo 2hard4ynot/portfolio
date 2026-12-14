@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christian Inot — Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="nav-left">
+
+            <a href="#home" class="logo">
+                <span class="logo-mark">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span>myportfolio</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#education">EDUCATION</a>
+            </div>
+
+        </div>
+
+        <div class="nav-right">
+
+            <button class="search-button" id="searchButton">
+                🔍
+            </button>
+
+            <a href="#contact" class="nav-contact">
+                CONTACT
+            </a>
+
+        </div>
+
+    </nav>
+
+<!--search-->
+
+    <div class="search-panel" id="searchPanel">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search projects..."
+        >
+
+    </div>
+
+
+    <!--profile-->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="profile-image-container">
+
+                    <img
+                        src="images/profile.jpg"
+                        alt="Profile photo"
+                        class="profile-image"
+                    >
+
+                </div>
+
+                <div class="hero-info">
+
+                    <div class="username-line">
+                        <span class="online-dot"></span>
+                        <span>student / developer</span>
+                    </div>
+
+                    <h1>Christian Inot</h1>
+
+                    <p class="username">
+                        @122503_xtianynot.mp4
+                    </p>
+
+                    <p class="hero-description">
+                        3rd-Year BSIT student, aspiring developer, and occasional
+                        internet enjoyer. I like building things,
+                        experimenting with ideas, and learning along the way.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="button primary">
+                            VIEW MY WORK
+                        </a>
+
+                        <a href="#contact" class="button secondary">
+                            GET IN TOUCH
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--stats-->
+
+            <div class="profile-stats">
+
+                <div class="stat">
+                    <strong>04</strong>
+                    <span>PROJECTS</span>
+                </div>
+
+                <div class="stat">
+                    <strong>06</strong>
+                    <span>SKILLS</span>
+                </div>
+
+                <div class="stat">
+                    <strong>03</strong>
+                    <span>YEARS LEARNING</span>
+                </div>
+
+                <div class="stat">
+                    <strong>∞</strong>
+                    <span>THINGS TO LEARN</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--abt-->
+
+        <section class="section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-number">01</span>
+
+                <div>
+                    <p class="eyebrow">THE PERSON BEHIND THE SCREEN</p>
+                    <h2>About Me</h2>
+                </div>
+
+            </div>
+
+
+            <div class="about-grid">
+
+                <div class="about-main">
+
+                    <p class="large-text">
+                        Hi! I'm <span class="highlight">Christian Inot</span>,
+                        a Bachelor of Science in Information Technology student who enjoys
+                        creating digital things.
+                    </p>
+
+                    <p>
+                        I'm currently learning how to turn ideas into
+                        functional websites, applications, and systems.
+                        I enjoy experimenting with different technologies
+                        and figuring out how things work.
+                    </p>
+
+                    <p>
+                        This portfolio is basically my little corner of
+                        the internet where I keep track of the things
+                        I've created, the technologies I'm learning,
+                        and some of the things that interest me.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="card-header">
+                        <span>QUICK FACTS</span>
+                        <span>✦</span>
+                    </div>
+
+                    <ul>
+
+                        <li>
+                            <span>Currently</span>
+                            <strong>3rd-Year IT Student</strong>
+                        </li>
+
+                        <li>
+                            <span>Location</span>
+                            <strong>Davao del Sur, Philippines</strong>
+                        </li>
+
+                        <li>
+                            <span>Interested in</span>
+                            <strong>Web Development</strong>
+                        </li>
+
+                        <li>
+                            <span>Favorite stack</span>
+                            <strong>Java / HTML / CSS</strong>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--proj-->
+
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading">
+
+                <span class="section-number">02</span>
+
+                <div>
+
+                    <p class="eyebrow">MY PERSONAL FILMOGRAPHY</p>
+
+                    <h2>Projects</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="projects-intro">
+
+                <p>
+                    A collection of academic projects, experiments,
+                    and things I made while learning.
+                </p>
+
+                <div class="project-filters">
+
+                    <button class="filter active" data-filter="all">
+                        ALL
+                    </button>
+
+                    <button class="filter" data-filter="web">
+                        WEB
+                    </button>
+
+                    <button class="filter" data-filter="java">
+                        JAVA
+                    </button>
+
+                    <button class="filter" data-filter="academic">
+                        ACADEMIC
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!--projgrid-->
+
+            <div class="project-grid" id="projectGrid">
+
+                
+<!--projgrid-->
+
+            <div class="project-grid" id="projectGrid">
+
+                <!-- Featured capstone project -->
+                <article
+                    class="project-card featured-capstone"
+                    data-category="web academic"
+                    data-title="HeatSafe Digos GIS-Based Heat Stress and Environmental Vulnerability Assessment System"
+                >
+                    <div class="capstone-live-preview">
+                        <div class="capstone-preview-bar">
+                            <span><i class="fas fa-circle"></i><i class="fas fa-circle"></i><i class="fas fa-circle"></i></span>
+                            <span>HEATSAFE DIGOS · LIVE LOCAL PREVIEW</span>
+                        </div>
+                        <iframe
+                            src="http://127.0.0.1:8000/"
+                            title="Live preview of the HeatSafe Digos application"
+                            loading="lazy"
+                        ></iframe>
+                        <p class="capstone-preview-fallback">If the preview does not appear, start the HeatSafe Digos Laravel server on this laptop, then refresh the portfolio.</p>
+                    </div>
+                    <div class="project-info capstone-info">
+                        <p class="capstone-kicker">FEATURED · ACADEMIC / DEVELOPMENT</p>
+                        <div class="project-title-row">
+                            <h3>HeatSafe Digos</h3>
+                            <span class="year">2026</span>
+                        </div>
+                        <p class="project-subtitle">GIS-Based Heat Stress and Environmental Vulnerability Assessment System</p>
+                        <p class="project-review">A capstone project focused on visualizing heat stress and environmental vulnerability in Digos City through geographic information and mapping, supporting local awareness and disaster risk reduction.</p>
+                        <div class="tags">
+                            <span>GIS</span><span>Mapping</span><span>Web Application</span><span>Laravel</span><span>PHP</span>
+                        </div>
+                        <p class="capstone-partner-note">Developed collaboratively as a capstone project.</p>
+                        <div class="capstone-actions">
+                            <a class="capstone-live-button" href="http://127.0.0.1:8000/" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-up-right-from-square"></i> Open Live Application
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+
+                <!--proj1-->
+
+                <article
+                    class="project-card"
+                    data-category="java academic"
+                    data-title="ShelfServe Library Management System"
+                >
+
+                    <div class="poster">
+
+                        <img
+                            src="images/project1.jpg"
+                            alt="ShelfServe project"
+                        >
+
+                        <div class="poster-overlay">
+
+                            <span class="project-type">
+                                JAVA
+                            </span>
+
+                            <a href="https://www.google.com"
+                                target="_blank"
+                                class="view-project">
+                                VIEW →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+
+                            <h3>ShelfServe</h3>
+
+                            <span class="year">
+                                2026
+                            </span>
+
+                        </div>
+
+                        <p class="project-subtitle">
+                            Library Management Information System
+                        </p>
+
+                        <div class="rating">
+
+                            <span class="stars">
+                                ★★★★★
+                            </span>
+
+                            <span>4.5</span>
+
+                        </div>
+
+                        <p class="project-review">
+                            A library management system designed to
+                            help administrators manage books, users,
+                            borrowing records, and requests.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Java</span>
+                            <span>MySQL</span>
+                            <span>NetBeans</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!--proj2-->
+
+                <article
+                    class="project-card"
+                    data-category="web academic"
+                    data-title="Personal Portfolio"
+                >
+
+                    <div class="poster">
+
+                        <img
+                            src="images/project2.jpg"
+                            alt="Portfolio project"
+                        >
+
+                        <div class="poster-overlay">
+
+                            <span class="project-type">
+                                WEB
+                            </span>
+
+                            <a href="https://www.google.com"
+                                target="_blank"
+                                class="view-project">
+                                VIEW →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+
+                            <h3>Personal Portfolio</h3>
+
+                            <span class="year">
+                                2026
+                            </span>
+
+                        </div>
+
+                        <p class="project-subtitle">
+                            Personal Website
+                        </p>
+
+                        <div class="rating">
+
+                            <span class="stars">
+                                ★★★★☆
+                            </span>
+
+                            <span>4.0</span>
+
+                        </div>
+
+                        <p class="project-review">
+                            A personal website created for Web Systems and Technologies
+                            course to showcase my background, interests, skills, and
+                            academic work.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!--proj3-->
+
+                <article
+                    class="project-card"
+                    data-category="web academic"
+                    data-title="SlideAlert"
+                >
+
+                    <div class="poster">
+
+                        <img
+                            src="images/project3.jpg"
+                            alt="SlideAlert project"
+                        >
+
+                        <div class="poster-overlay">
+
+                            <span class="project-type">
+                                APP
+                            </span>
+
+                            <a href="https://www.google.com"
+                                target="_blank"
+                                class="view-project">
+                                VIEW →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+
+                            <h3>SlideAlert</h3>
+
+                            <span class="year">
+                                2026
+                            </span>
+
+                        </div>
+
+                        <p class="project-subtitle">
+                            Landslide Alert Application
+                        </p>
+
+                        <div class="rating">
+
+                            <span class="stars">
+                                ★★★★☆
+                            </span>
+
+                            <span>4.2</span>
+
+                        </div>
+
+                        <p class="project-review">
+                            A concept for a location-based landslide
+                            alert application using weather information
+                            and nearby evacuation locations.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Android</span>
+                            <span>API</span>
+                            <span>Firebase</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!--proj4-->
+
+                <article
+                    class="project-card"
+                    data-category="web"
+                    data-title="Experimental Website"
+                >
+
+                    <div class="poster">
+
+                        <img
+                            src="images/project4.jpg"
+                            alt="Experimental website"
+                        >
+
+                        <div class="poster-overlay">
+
+                            <span class="project-type">
+                                EXPERIMENT
+                            </span>
+
+                            <a href="https://www.google.com"
+                                target="_blank"
+                                class="view-project">
+                                VIEW →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+
+                            <h3>Experimental Website</h3>
+
+                            <span class="year">
+                                2026
+                            </span>
+
+                        </div>
+
+                        <p class="project-subtitle">
+                            Front-End Experiment
+                        </p>
+
+                        <div class="rating">
+
+                            <span class="stars">
+                                ★★★★☆
+                            </span>
+
+                            <span>4.0</span>
+
+                        </div>
+
+                        <p class="project-review">
+                            A small experiment exploring layouts,
+                            typography, animations, and different
+                            approaches to web design.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!--skills-->
+
+        <section class="section" id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-number">03</span>
+
+                <div>
+
+                    <p class="eyebrow">MY CURRENT WATCHLIST</p>
+
+                    <h2>Skills</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="skills-layout">
+
+
+                <div class="skill-intro">
+
+                    <p class="large-text">
+                        Things I'm currently
+                        <span class="highlight">learning</span>,
+                        using, or trying not to break.
+                    </p>
+
+                    <p>
+                        I'm still developing my skills, so this list
+                        represents technologies and concepts that I've
+                        encountered during my studies.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-list">
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>HTML / CSS</span>
+                            <span>★★★★☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 85%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>Java</span>
+                            <span>★★★★☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 75%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>★★★☆☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 60%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>MySQL</span>
+                            <span>★★★★☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 70%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>Laravel</span>
+                            <span>★★★☆☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 60%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-item">
+
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>★★★☆☆</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <span style="width: 50%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--educ-->
+
+        <section class="section" id="education">
+
+            <div class="section-heading">
+
+                <span class="section-number">04</span>
+
+                <div>
+
+                    <p class="eyebrow">THE ORIGIN STORY</p>
+
+                    <h2>Education</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline">
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        2023 — PRESENT
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>Bachelor of Science in Information Technology</h3>
+
+                        <p class="institution">
+                            Davao del Sur State College
+                        </p>
+
+                        <p>
+                            Currently pursuing a degree in Information
+                            Technology with an interest in software
+                            development, databases, and web technologies.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        2018 — 2020
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>Senior High School</h3>
+
+                        <p class="institution">
+                            Cor Jesu College
+                        </p>
+
+                        <p>
+                            With Honors
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--cl-->
+
+        <section class="section learning-section">
+
+            <div class="section-heading">
+
+                <span class="section-number">05</span>
+
+                <div>
+
+                    <p class="eyebrow">CURRENTLY WATCHING</p>
+
+                    <h2>Currently Learning</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="learning-grid">
+
+
+                <div class="learning-card">
+
+                    <span class="learning-number">
+                        01
+                    </span>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Improving my understanding of responsive
+                        layouts, JavaScript, and modern web design.
+                    </p>
+
+                </div>
+
+
+                <div class="learning-card">
+
+                    <span class="learning-number">
+                        02
+                    </span>
+
+                    <h3>Database Design</h3>
+
+                    <p>
+                        Learning how to properly structure,
+                        normalize, and connect databases.
+                    </p>
+
+                </div>
+
+
+                <div class="learning-card">
+
+                    <span class="learning-number">
+                        03
+                    </span>
+
+                    <h3>Laravel</h3>
+
+                    <p>
+                        Getting into Laravel and learning how to turn simple PHP projects 
+                        into more structured and dynamic web applications.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--contact-->
+
+        <section class="contact-section" id="contact">
+
+            <div class="contact-content">
+
+                <p class="eyebrow">
+                    END CREDITS
+                </p>
+
+                <h2>
+                    Let's talk.
+                </h2>
+
+                <p>
+                    Have a question, project idea, or just want to
+                    say hi? My inbox is open.
+                </p>
+
+                <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=christian.inot1227@gmail.com"
+                    target="_blank"
+                    class="button primary big-button"
+                >
+                    Send A Message →
+                </a>
+
+            </div>
+
+
+            <div class="contact-details">
+
+                <div>
+                    <span>EMAIL</span>
+                    <a href="mailto:your@email.com">
+                        christian.inot1227@gmail.com
+                    </a>
+                </div>
+
+                <div>
+                    <span>GITHUB</span>
+                    <a href="#">
+                        github.com/2hard4ynot
+                    </a>
+                </div>
+
+                <div>
+                    <span>INSTAGRAM</span>
+                    <a href="#">
+                        @122503_xtianynot.mp4
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!--footer-->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span class="logo-mark">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+
+            myportfolio
+
+        </div>
+
+        <p>
+            Designed & built by Christian Inot.
+        </p>
+
+        <p class="footer-small">
+            A Student Portfolio · 2026
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
